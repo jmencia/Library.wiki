@@ -1,4 +1,4 @@
-Welcome!, Friend, to the Library! My name is [Trivnew](U->T), and I am one of the librarians of this place. This Library is open to all who are looking for information. if you need to contact me you can contact me at [Trivnew](64:UUUUUUU)
+Welcome!, Friend, to the Library! My name is [Trivnew](U->T), and I am one of the librarians of this place. This Library is open to all who are looking for information. if you need to contact me you can contact me [Im always nearby](64:UUUUUUU)
 To get you started here is some information that i found interesting. 
 
 * [JIRA REST Tutorial](https://ecosystem.atlassian.net/wiki/display/JRJC/Tutorial), I have taken some [[notes on JIRA REST]]. I hope this might be of some help to you. 
