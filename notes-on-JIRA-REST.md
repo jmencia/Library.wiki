@@ -1,5 +1,3 @@
-My Notes:
- 
 ### Maven Dependencies
     <dependencies>
       <dependency>
